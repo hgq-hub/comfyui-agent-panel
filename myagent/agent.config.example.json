@@ -1,0 +1,13 @@
+{
+  "llm": {
+    "protocol": "anthropic",
+    "base_url": "http://127.0.0.1:8080",
+    "model": "qwen4",
+    "max_tokens": 4096,
+    "temperature": 0.2
+  },
+  "agent": {
+    "max_turns": 24,
+    "workspace": "./out"
+  }
+}

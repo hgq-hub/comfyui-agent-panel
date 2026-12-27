@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# 运行产物 —— 图片/日志属于运行结果，不进版本库
+out/
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 临时校验文件（node --check 用）
+_chk.mjs
+
+# 本地密钥：绝不能进版本库
+agent.config.json
+.env
+
+# 节点目录缓存：由 ComfyUI 实时生成，不是源码
+myagent/.cache/
+
+# 校验脚本的临时依赖（recheck 里用 npm install jsdom --no-save 装的，不是项目依赖）
+recheck/node_modules/
+recheck/package-lock.json
+
+# 生成产物：校验探针每次重写，不进版本库
+recheck/ui_probe.html
+
+# 工作区私有数据与本地笔记，不属于项目源码
+.workbuddy/
+*.miora
+*.local.md
